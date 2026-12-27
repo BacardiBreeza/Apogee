@@ -1,0 +1,912 @@
+{
+ "schema": "apogee-wayfinder-catalogue-v1",
+ "world": "minecraft:azuras",
+ "note": "Research catalogue only. Unlocated entries must not create compass or map markers. Map areas are supplied separately.",
+ "destinations": [
+  {
+   "category": "Capitals",
+   "destination": "Caurost",
+   "status": "alias-existing",
+   "existing_id": "forum-caurost",
+   "x": 3500.5,
+   "y": null,
+   "z": 220.5,
+   "type": "city",
+   "note": "The Princedom of Cauróst, on the east coast.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Capitals",
+   "destination": "Empire",
+   "status": "capital-alias-review",
+   "existing_id": "my4qwhb6c3",
+   "x": 1420.1,
+   "y": null,
+   "z": -904.5,
+   "type": "ruin",
+   "note": "Capital Valenne (formerly Rittersberg); existing Vallene marker is typed ruin, so confirm current site/type before relabelling.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/270845-map-of-the-imperial-crownlands-671-aa/"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Capitals",
+   "destination": "Idunia",
+   "status": "capital-alias-review",
+   "existing_id": "forum-alduun",
+   "x": -765.5,
+   "y": null,
+   "z": -65.5,
+   "type": "city",
+   "note": "Existing forum note identifies Alduun as Idunian capital; same destination likely, not another pin.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/272793-map-of-idunia-307-sa/"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Capitals",
+   "destination": "Kurai-Kuni",
+   "status": "existing",
+   "existing_id": "forum-kurai-kuni",
+   "x": 212.5,
+   "y": null,
+   "z": 514.5,
+   "type": "city",
+   "note": "The Shugonate's city, on Storm Island. Its story had a finale in December, so it may be empty.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Capitals",
+   "destination": "Maehrel-Vaxu",
+   "status": "existing",
+   "existing_id": "forum-maehrel-vaxu",
+   "x": -3064.5,
+   "y": null,
+   "z": 2339.5,
+   "type": "town",
+   "note": "The dark elves, on Palm Island. Placed from the server's map, so it may be a little off.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Capitals",
+   "destination": "Norland",
+   "status": "capital-alias-review",
+   "existing_id": "forum-verdrgrad",
+   "x": 150.5,
+   "y": null,
+   "z": -2204.5,
+   "type": "city",
+   "note": "Existing forum note identifies Verdrgrad as Norland capital; same destination likely, not another pin.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Capitals",
+   "destination": "Viridian Enclave",
+   "status": "existing",
+   "existing_id": "forum-viridian-enclave",
+   "x": 3011.5,
+   "y": null,
+   "z": -1004.5,
+   "type": "town",
+   "note": "The wood elves, by the ring-shaped lake. (Best guess: check it when you're there.)",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Settlements",
+   "destination": "Fenn",
+   "status": "existing",
+   "existing_id": "forum-fenn",
+   "x": 917.5,
+   "y": null,
+   "z": -2699.5,
+   "type": "city",
+   "note": "The snow elves' walled town.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Settlements",
+   "destination": "Nurzum'Krug",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "town",
+   "note": "Public settlement; not automatically equivalent to historic Ghorazad.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Settlements",
+   "destination": "Scholars of Ogradyr",
+   "status": "alias-existing",
+   "existing_id": "forum-ogradyr",
+   "x": 2279.5,
+   "y": null,
+   "z": -2123.5,
+   "type": "town",
+   "note": "The Scholars of Ogradyr. Placed from the server's map. (Best guess: check it when you're there.)",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Settlements",
+   "destination": "Taliyu'lin",
+   "status": "existing",
+   "existing_id": "forum-taliyu-lin",
+   "x": -2566.5,
+   "y": null,
+   "z": 1157.5,
+   "type": "town",
+   "note": "The Silver City of the high elves.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Caurost",
+   "destination": "Illivira",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Caurost",
+   "destination": "Taellach",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Caurost",
+   "destination": "Tahaer'amonn",
+   "status": "public-coordinate-review",
+   "existing_id": null,
+   "x": 2874,
+   "y": 120,
+   "z": -128,
+   "type": "temple",
+   "note": "Public sanctuary invitation gives XYZ; proposed discovery-gated area only, verify route target and footprint.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/270389-open-letter-the-clerics-of-tahaeramonn/"
+   ],
+   "active_new_marker": false,
+   "proposed_area_id": "wayfinder-tahaer-amonn"
+  },
+  {
+   "category": "Caurost",
+   "destination": "The Sunlit Sanctum",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "temple",
+   "note": "Public account places the sanctuary above the eastern Caurosi shore, on a cliff; exact point unknown.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/270252-s%E1%B4%9C%C9%B4%CA%9F%C9%AA%E1%B4%9B-%E1%B4%84%E1%B4%8F%E1%B4%A0%E1%B4%87%C9%B4%E1%B4%80%C9%B4%E1%B4%9B-%E1%B4%9B%CA%9C%E1%B4%87-s%C9%AA%E1%B4%87%C9%A2%E1%B4%87/"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Alba",
+   "status": "existing",
+   "existing_id": "my4qovo116",
+   "x": 1364.3,
+   "y": null,
+   "z": -358.8,
+   "type": "city",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Ambridge",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Avistra",
+   "status": "existing",
+   "existing_id": "forum-avistra",
+   "x": 1857.5,
+   "y": null,
+   "z": 800.5,
+   "type": "city",
+   "note": "The Duchy of Avistra, between the snowy ridges.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Blackvale",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Imperial map places it in western Crownlands; Wayfinder listing confirms routing entry, not current building condition.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/270845-map-of-the-imperial-crownlands-671-aa/"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Cascanova",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Edessa",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Southern Imperial Crownlands; survey mentions future site of Edessa, so actual modern entry needs verification.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/270845-map-of-the-imperial-crownlands-671-aa/"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Lorraine",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Myrine",
+   "status": "existing",
+   "existing_id": "forum-myrine",
+   "x": 845.5,
+   "y": null,
+   "z": -414.5,
+   "type": "city",
+   "note": "The Principality of Myrine. (Best guess: check it when you're there.)",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "NGS",
+   "status": "alias-existing",
+   "existing_id": "my4qy6x0cp",
+   "x": 1172.1,
+   "y": null,
+   "z": -1022.5,
+   "type": "library",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Reinmar",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Western Imperial Crownlands; public imperial survey.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/270845-map-of-the-imperial-crownlands-671-aa/"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Shennock",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Silasia",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Sternfell",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Southern Imperial Crownlands; public imperial survey.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/270845-map-of-the-imperial-crownlands-671-aa/"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Tarnavon",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Trost",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Valenne",
+   "status": "existing-review",
+   "existing_id": "my4qwhb6c3",
+   "x": 1420.1,
+   "y": null,
+   "z": -904.5,
+   "type": "ruin",
+   "note": "Existing Vallene spelling and ruin type need review. Forum describes the imperial capital as Valenne.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/270845-map-of-the-imperial-crownlands-671-aa/"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Valmont",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Empire_of_Man",
+   "destination": "Valwyck",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Northern Imperial Crownlands; public imperial survey.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/270845-map-of-the-imperial-crownlands-671-aa/"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Idunia",
+   "destination": "Adria",
+   "status": "alias-review",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "city",
+   "note": "Adria and nearby Belgrade require identity confirmation; avoid duplicate markers.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Idunia",
+   "destination": "Aelwen",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Idunia",
+   "destination": "Alduun",
+   "status": "existing",
+   "existing_id": "forum-alduun",
+   "x": -765.5,
+   "y": null,
+   "z": -65.5,
+   "type": "city",
+   "note": "Capital of the High Kingdom of Idunia, on the autumn isle.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/272793-map-of-idunia-307-sa/"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Idunia",
+   "destination": "Angrenost",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Idunia",
+   "destination": "Cartref Mor",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Idunia",
+   "destination": "Edrica",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Public Idunian survey mentions its tavern, but does not give block coordinates.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/272793-map-of-idunia-307-sa/"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Idunia",
+   "destination": "Kazan",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Idunia",
+   "destination": "Laraindòrn",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Far north of Idunia per public Idunian survey; spelling corrected from log replacement character.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/272793-map-of-idunia-307-sa/"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Idunia",
+   "destination": "Petra",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Potential capital alias Riviènse; confirm route target before adding a distinct location.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Idunia",
+   "destination": "Roenveld",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Far south of Idunia per public survey.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/272793-map-of-idunia-307-sa/"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Idunia",
+   "destination": "Salazar",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Idunia",
+   "destination": "Theonus",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Idunia",
+   "destination": "Tir-Glas",
+   "status": "existing",
+   "existing_id": "forum-tir-glas",
+   "x": -1326.5,
+   "y": null,
+   "z": -384.5,
+   "type": "city",
+   "note": "Idunia. The Grand Tilt was held here in December.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Idunia",
+   "destination": "Viru",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Karovya",
+   "destination": "Karovya",
+   "status": "ambiguous",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "city",
+   "note": "Karovya route target requires verification; do not assume Rostig and Karovya are identical.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Kurai-Kuni",
+   "destination": "Junmura",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "town",
+   "note": "Named in River Delta Province alongside Moriwake; older 2024 Jun Lei coordinates may predate Azuras and are excluded.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/272329-shugo%E2%80%99s-directive-imminent-departure/"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Kurai-Kuni",
+   "destination": "Yorumachi",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "town",
+   "note": "Named alongside Raijima; recent political departure creates status uncertainty.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/272329-shugo%E2%80%99s-directive-imminent-departure/"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Maehrel-Vaxu",
+   "destination": "The Temple",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "other",
+   "note": "Wayfinder name verified; exact target and coordinates pending.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Norland",
+   "destination": "BrSyndicate",
+   "status": "public-coordinate-review",
+   "existing_id": null,
+   "x": -861,
+   "y": 65,
+   "z": -1670,
+   "type": "other",
+   "note": "Public guild meeting point; likely Bronze Syndicate of the Maker. Confirm Wayfinder arrival is the same.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/topic/268250-bronze-syndicate-of-the-maker/"
+   ],
+   "active_new_marker": false,
+   "proposed_area_id": "wayfinder-bronze-syndicate"
+  },
+  {
+   "category": "Norland",
+   "destination": "Brunnfell",
+   "status": "existing",
+   "existing_id": "forum-brunnfell",
+   "x": -261.5,
+   "y": null,
+   "z": -2130.5,
+   "type": "town",
+   "note": "Norland, west of the capital.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Norland",
+   "destination": "Kaer Skollreach",
+   "status": "existing",
+   "existing_id": "forum-kaer-skollreach",
+   "x": -610.5,
+   "y": null,
+   "z": -2239.5,
+   "type": "castle",
+   "note": "Norland. The Night Market was held here in November.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Norland",
+   "destination": "Kastell Hamaracz",
+   "status": "existing",
+   "existing_id": "forum-kastell-hamaracz",
+   "x": -457.5,
+   "y": null,
+   "z": -2380.5,
+   "type": "castle",
+   "note": "Norland. The big farms are beside it.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Norland",
+   "destination": "Mechanikas",
+   "status": "existing",
+   "existing_id": "forum-mechanikas",
+   "x": -704.5,
+   "y": null,
+   "z": -1789.5,
+   "type": "other",
+   "note": "Norland, in Greyvein. (Best guess: check it when you're there.)",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Norland",
+   "destination": "Solheim",
+   "status": "existing",
+   "existing_id": "forum-solheim",
+   "x": -1274.5,
+   "y": null,
+   "z": -2437.5,
+   "type": "town",
+   "note": "Norland, out on the western shore.",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Norland",
+   "destination": "Wynlomere",
+   "status": "existing",
+   "existing_id": "forum-wynlomere",
+   "x": -574.5,
+   "y": null,
+   "z": -1964.5,
+   "type": "town",
+   "note": "Norland. The garden town south of Kaer Skollreach. (Best guess: check it when you're there.)",
+   "sources": [
+    "Public Wayfinder destination menu"
+   ],
+   "active_new_marker": false
+  },
+  {
+   "category": "Viridian_Enclave",
+   "destination": "Murmuring Hollow",
+   "status": "missing",
+   "existing_id": null,
+   "x": null,
+   "y": null,
+   "z": null,
+   "type": "town",
+   "note": "Listed as a Viridian vassal on its forum; coordinate unknown.",
+   "sources": [
+    "Public Wayfinder destination menu",
+    "https://www.lordofthecraft.net/forums/forum/1435-the-viridian-enclave/page/2/"
+   ],
+   "active_new_marker": false
+  }
+ ]
+}
